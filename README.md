@@ -1,2 +1,2 @@
 # prime
-this is demo for git and Github class
+this is demo for git and Github class.
